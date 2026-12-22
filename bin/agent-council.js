@@ -24,7 +24,7 @@ function stripFlags(args, valueFlags, boolFlags = []) {
 
 function printUsage() {
   console.error([
-    'Usage: agent-civilization <command> [options]',
+    'Usage: agent-council <command> [options]',
     '',
     'Commands:',
     '  overview [--data-dir <dir>]',
