@@ -1,0 +1,32 @@
+{
+  "name": "agent-civilization",
+  "version": "1.0.0",
+  "description": "Unified 5-layer multi-agent runtime: stateful citizens, persona rollback tuning, 2-round council, 4-level adaptive swarms, and cross-process locking.",
+  "main": "src/index.js",
+  "bin": {
+    "agent-civilization": "bin/agent-civilization.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "overview": "node bin/agent-civilization.js overview"
+  },
+  "keywords": [
+    "multi-agent",
+    "agent-civilization",
+    "agent-swarms",
+    "agent-council",
+    "stateful-agents",
+    "kv-cache",
+    "node"
+  ],
+  "author": "Mohammed KM <mr.mohammed.km@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://civilization.mohammed-km.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohd-km/agent-civilization.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
