@@ -313,7 +313,7 @@ test('Layer 5 (Runtime): .corrupt-* preservation, isolated worker thread, and cr
 
 test('CLI: overview, solve --dry-run, council --dry-run, reflect --dry-run, tune --dry-run', () => {
   const dir = makeTempDir();
-  const bin = path.resolve(__dirname, '../bin/agent-civilization.js');
+  const bin = path.resolve(__dirname, '../bin/agent-council.js');
 
   const ov = JSON.parse(execFileSync(process.execPath, [bin, 'overview', '--data-dir', dir], { encoding: 'utf8' }));
   assert.equal(Object.keys(ov.agents).length, 6);
